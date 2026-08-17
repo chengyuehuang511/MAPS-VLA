@@ -1,3 +1,5 @@
+
+
 # MAPS: Preserving Vision-Language Representations via Module-Wise Proximity Scheduling for Better VLA Generalization
 
 <div align="center">
@@ -68,16 +70,16 @@ conda env create -f environment.yml
 conda activate maps-vla
 ```
 
-> **Flash Attention** must be built after the editable install (it compiles against your installed PyTorch):
-> ```bash
-> pip install flash-attn==2.5.5 --no-build-isolation
-> ```
-
 ### 3. Install MAPS-VLA in editable mode
 
 ```bash
 pip install -e .
 ```
+
+> **Flash Attention** must be built after the editable install (it compiles against your installed PyTorch):
+> ```bash
+> pip install flash-attn==2.5.5 --no-build-isolation
+> ```
 
 ### 4. Install simulation benchmark dependencies
 
